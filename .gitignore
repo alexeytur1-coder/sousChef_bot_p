@@ -1,0 +1,18 @@
+# Папка виртуального окружения
+/venv/
+
+# Файлы и папки IDE PyCharm
+.idea/
+*.iml
+
+# Файлы и папки VS Code
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.pyc
+__pycache__/
